@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Анимация — "даня идика иы наху"</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="glow"></div>
+
+    <!-- Текст: каждый символ в span для разнесённой анимации -->
+    <h1 class="message" aria-label="даня идика иы наху">
+      <!-- используем точно то, что написал пользователь -->
+      <span style="--i:0">д</span>
+      <span style="--i:1">а</span>
+      <span style="--i:2">н</span>
+      <span style="--i:3">я</span>
+      <span style="--i:4"> </span>
+      <span style="--i:5">и</span>
+      <span style="--i:6">д</span>
+      <span style="--i:7">и</span>
+      <span style="--i:8">к</span>
+      <span style="--i:9">а</span>
+      <span style="--i:10"> </span>
+      <span style="--i:11">и</span>
+      <span style="--i:12">ы</span>
+      <span style="--i:13"> </span>
+      <span style="--i:14">н</span>
+      <span style="--i:15">а</span>
+      <span style="--i:16">х</span>
+      <span style="--i:17">у</span>
+    </h1>
+
+    <!-- конфетти элементы -->
+    <div class="confetti" aria-hidden="true">
+      <i style="--n:0;"></i><i style="--n:1;"></i><i style="--n:2;"></i><i style="--n:3;"></i><i style="--n:4;"></i>
+      <i style="--n:5;"></i><i style="--n:6;"></i><i style="--n:7;"></i><i style="--n:8;"></i><i style="--n:9;"></i>
+      <i style="--n:10;"></i><i style="--n:11;"></i><i style="--n:12;"></i><i style="--n:13;"></i><i style="--n:14;"></i>
+    </div>
+
+    <div class="footer">Нажми F11 — для полного погружения ✨</div>
+  </div>
+</body>
+</html>
